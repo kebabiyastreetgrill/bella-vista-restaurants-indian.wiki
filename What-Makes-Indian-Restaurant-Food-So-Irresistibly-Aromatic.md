@@ -10,7 +10,7 @@ For example, spices like cardamom, cumin, cloves, and coriander each bring their
 
 Aromas in Indian cuisine begin with masalas or spice blends. These blends are often homemade and vary from region to region — and even from kitchen to kitchen. Masalas may include a dozen or more spices, each dry-roasted and ground to perfection.
 
-The process of dry-roasting spices before grinding enhances their essential oils, intensifying both flavour and aroma. In many [bella vista restaurants indian](https://www.kebabiya.com.au/) food fans frequent, chefs continue this traditional approach, preparing their own masalas fresh in-house to ensure an authentic and deeply aromatic dining experience.
+The process of dry-roasting spices before grinding enhances their essential oils, intensifying both flavour and aroma. In many [Bella Vista restaurants indian](https://www.kebabiya.com.au/) food fans frequent, chefs continue this traditional approach, preparing their own masalas fresh in-house to ensure an authentic and deeply aromatic dining experience.
 
 ## Tempering: The Secret Weapon
 
